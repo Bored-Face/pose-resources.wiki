@@ -4,4 +4,5 @@
 - [Home](Home)
 - [Installation](Installation)
 - Advanced
+  - [Adding Custom Capes](Custom-Capes)
   - [Adding Custom Skins](Custom-Skins)
