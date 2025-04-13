@@ -56,7 +56,7 @@ To add a custom player skin to the P.O.S.E. resource pack, follow these steps:
 
 5. **Update the Item File**
 
-   Inside the file you've just copied (in our case `default_wide.json`) and renamed, replace **every instance** of `default_wide` with the player's name in lowercase (in our case `lardtom.json`). See this example below:
+   Inside the file you've just copied (in our case `default_wide.json`) and renamed, replace **every instance** of `default_wide` with the player's name in lowercase (in our case `lardtom`). See this example below:
 
    This...
    ```json
